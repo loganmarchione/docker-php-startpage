@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "035bb19e454884ddc515ef67f87a053c",
+    "content-hash": "b16c8ac6af10a959e3d4e59e0bf6a306",
     "packages": [
         {
             "name": "fortawesome/font-awesome",
@@ -90,16 +90,16 @@
         },
         {
             "name": "simple-icons/simple-icons",
-            "version": "16.29.0",
+            "version": "16.41.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/simple-icons/simple-icons.git",
-                "reference": "9e22f29ca8f771f019a6451dfa6477028ec7a761"
+                "reference": "985fc8957a7caa1924d98da6c68887b68f1afa85"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/simple-icons/simple-icons/zipball/9e22f29ca8f771f019a6451dfa6477028ec7a761",
-                "reference": "9e22f29ca8f771f019a6451dfa6477028ec7a761",
+                "url": "https://api.github.com/repos/simple-icons/simple-icons/zipball/985fc8957a7caa1924d98da6c68887b68f1afa85",
+                "reference": "985fc8957a7caa1924d98da6c68887b68f1afa85",
                 "shasum": ""
             },
             "type": "library",
@@ -127,7 +127,8 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-08-29T01:29:27+00:00"
+            "time": "2026-12-13T01:28:52+00:00",
+            "published-time": "2026-12-13T01:28:57+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -533,5 +534,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
