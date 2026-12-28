@@ -1,11 +1,11 @@
-# docker-php-startpage
+# ⚠️ WARNING ⚠️
 
-[![CI/CD](https://github.com/loganmarchione/docker-php-startpage/actions/workflows/main.yml/badge.svg)](https://github.com/loganmarchione/docker-php-startpage/actions/workflows/main.yml)
-[![Docker Image Size (latest semver)](https://img.shields.io/docker/image-size/loganmarchione/docker-php-startpage)](https://hub.docker.com/r/loganmarchione/docker-php-startpage)
+Due to all the PHP vulnerabilities (late 2026), I'm not maintaining or patching this anymore.
+
+# docker-php-startpage
 
 Runs a PHP-based startpage in Docker
   - Source code: [GitHub](https://github.com/loganmarchione/docker-php-startpage)
-  - Docker container: [Docker Hub](https://hub.docker.com/r/loganmarchione/docker-php-startpage)
   - Image base: [PHP](https://hub.docker.com/_/php)
   - Init system: N/A
   - Application: N/A
@@ -37,10 +37,6 @@ Runs a PHP-based startpage in Docker
 
 ## Docker image information
 
-### Docker image tags
-  - `latest`: Latest version
-  - `X.X.X`: [Semantic version](https://semver.org/) (use if you want to stick on a specific version)
-
 ### Environment variables
 N/A
 
@@ -53,30 +49,6 @@ N/A
 | Volume on host            | Volume in container          | Comments                           |
 |---------------------------|------------------------------|------------------------------------|
 | Choose at your discretion | /var/www/html/user_includes  | Used to store user config files    |
-
-### Example usage
-Below is an example docker-compose.yml file.
-```
-version: '3'
-services:
-  startpage:
-    container_name: docker-php-startpage
-    restart: unless-stopped
-    networks:
-      - startpage
-    ports:
-      - '8888:80'
-    volumes:
-      - 'user_includes:/var/www/html/user_includes'
-    image: loganmarchione/docker-php-startpage:latest
-
-networks:
-  startpage:
-
-volumes:
-  user_includes:
-    driver: local
-```
 
 ### Debugging only
 
